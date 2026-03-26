@@ -1,0 +1,175 @@
+/* THE MINTY MACARON - COMPLETE STYLESHEET
+   Junior Web Designer Project 
+*/
+
+/* 1. General Page Setup */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FAF9F6; /* Cream White */
+    color: #444;
+    line-height: 1.6;
+}
+
+/* 2. Header and Navigation [cite: 51] */
+header {
+    background-color: #F0FFF4; /* Pastel Mint */
+    padding: 30px;
+    text-align: center;
+    border-bottom: 3px solid #D1E7D1;
+}
+
+header h1 {
+    margin: 0;
+    color: #88B04B; /* Sage Green */
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #FFFFFF;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #FFB7B2; /* Pastel Salmon/Peach */
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #88B04B; /* Change color on hover */
+}
+
+/* 3. Layout Containers [cite: 50, 53] */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Split layout for About/Contact pages */
+.flex-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap; /* Makes it responsive for mobile */
+}
+
+.flex-item {
+    flex: 1;
+    min-width: 320px;
+}
+
+/* 4. Images & Placeholders [cite: 52] */
+.banner-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 400px;
+    background-color: #E2E8F0;
+    border: 3px dashed #FFB7B2;
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 5. Tables (For Menu Page) [cite: 41, 69] */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #FFEDEB;
+}
+
+th {
+    background-color: #FFEDEB; /* Pastel Peach */
+    color: #D4817D;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* 6. Forms (For Contact Page) [cite: 43, 72] */
+.contact-section {
+    background-color: #FFF;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #DDD;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #88B04B;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #6D8E3C;
+}
+
+/* 7. Footer [cite: 29] */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #F0FFF4;
+    color: #88B04B;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* 8. Typography [cite: 48, 57] */
+h2 {
+    color: #88B04B;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
